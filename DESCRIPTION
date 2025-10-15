@@ -1,0 +1,11 @@
+Package: DemoPackage
+Type: Package
+Title: Das ist ein Demo Package
+Version: 0.0.1
+Author: Benjamin Marti
+Maintainer: Benjamin Marti <benjamin.marti@bs.ch>
+Description: Minimal package example using only base R.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
